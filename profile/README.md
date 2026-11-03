@@ -7,10 +7,10 @@ test them against bars set in advance.
 email on the sender’s device and asks before a possible sensitive disclosure leaves. All nine pre-registered gate plans
 are published, failures included. [Case study](https://jamesdimachkie.com/work/guardcell/)
 
-**[Legible Film](https://github.com/JamesDimachkie/legible-film)**: an open-source Agent Skill that teaches coding agents
-to make short videos the way a careful director, editor and finisher would. In a published five-request test of
-version 1.0 on one model, graded by another model family, agents using it met 35 of 35 of the method’s expectations,
-against 10 of 35 without.
+**[Legible Film](https://github.com/JamesDimachkie/legible-film)**: an open-source Agent Skill that lets Claude Code,
+Codex and other coding agents make and edit video, and check the file a viewer receives. Claude Code made its 2.1 launch
+film with it. On its test material, all 240 cuts inside spoken lines landed in measured silence.
+[Case study](https://jamesdimachkie.com/work/legible-film/)
 
 **[Receiver Reliance](https://github.com/JamesDimachkie/receiver-reliance)**: the reference implementation for a study of
 1,805 synthetic agent episodes on when one AI agent should trust another’s work,
